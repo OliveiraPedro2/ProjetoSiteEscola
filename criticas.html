@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Críticas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script src="reviews.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+    <header class="header">
+  <div class="brand">
+        <img class="logo" src="img/logo.png" alt="">
+      </div>
+      <nav aria-label="principal">
+        <a href="index.html">Início</a>
+        <a href="index.html">Filmes Mais Populares</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="criticas.html" style="color:#fff;">Minhas Avaliações</a>
+      </nav>
+</header>
+
+<main class="container reviews-page">
+
+  <section class="review-form">
+    <h2>Escrever crítica</h2>
+
+    <label for="movieSelect">Filme</label>
+    <select id="movieSelect" required>
+      <option value="">Selecione um filme</option>
+    </select>
+
+    <label for="reviewText">Sua crítica</label>
+    <textarea id="reviewText" placeholder="Escreva sua opinião..." required></textarea>
+
+    <button id="submitReview">Publicar</button>
+  </section>
+
+  <section class="reviews-feed">
+    <h2>Críticas recentes</h2>
+    <div id="reviewsList" class="reviews-list"></div>
+  </section>
+
+</main>
+<footer>
+      <nav>
+        <a href="sobre.html">Sobre</a>
+        <a href="#">Contato</a>
+        <a href="#">Termos</a>
+      </nav>
+      <div class="copyright">© <span id="year"></span> Absolute Critics. Todos os direitos reservados.</div>
+    </footer>
+</div>
+</body>
+</html>
